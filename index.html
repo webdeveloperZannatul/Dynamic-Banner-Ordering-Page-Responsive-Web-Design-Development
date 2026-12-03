@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082e68">
+<title>BannerPro | Custom Banner Configurator</title>
+<style>
+:root{--navy:#082e68;--navy2:#0b438b;--blue:#0878df;--sky:#e7f3ff;--gold:#ffb900;--gold2:#ffd35a;--ink:#10264d;--muted:#63718a;--line:#dce4ef;--bg:#f5f8fc;--white:#fff;--shadow:0 12px 35px rgba(11,43,91,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.topbar{height:76px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(4.2vw,24px);gap:24px;box-shadow:0 2px 12px #0a2b5910;position:relative;z-index:2}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:240px}.brand-mark{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#ffca22 0 36%,#0a73d8 37% 70%,#082e68 71%);color:#fff;font-size:28px;font-weight:900;box-shadow:inset 0 0 0 5px #fff}.brand-name{font-size:29px;line-height:1;font-weight:850;letter-spacing:-1.2px}.brand-name span{color:#0878df}.brand small{display:block;font-size:12px;letter-spacing:1.5px;font-weight:650;margin-top:4px}.nav{display:flex;align-items:center;gap:30px}.nav a{color:#14284b;text-decoration:none;font-weight:650;font-size:14px}.nav a:hover{color:var(--blue)}.cart-top{border:0;background:var(--navy);color:#fff;border-radius:12px;padding:13px 18px;font-weight:750;box-shadow:0 6px 14px #082e6824}.hero{background:linear-gradient(105deg,#07306c,#052657 70%,#073c7a);color:#fff;min-height:132px;padding:22px max(9.5vw,28px);display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;pointer-events:none}.hero:before{width:360px;height:220px;left:-190px;top:-120px;border:36px solid #0a76d2;transform:rotate(35deg);opacity:.65}.hero:after{width:240px;height:180px;right:-130px;bottom:-140px;background:var(--gold);transform:rotate(-35deg)}.hero-copy,.hero-features{position:relative;z-index:1}.hero h1{margin:0 0 6px;font-size:clamp(25px,3vw,39px);letter-spacing:-1.2px;line-height:1.15}.hero h1 span{color:var(--gold)}.hero p{margin:0;font-size:16px;color:#e8f2ff}.hero-features{display:flex;gap:28px;border-left:1px solid #ffffff60;padding-left:34px}.feature{text-align:center;min-width:70px;font-size:12px;line-height:1.3;color:#fff}.feature b{display:block;font-size:24px;margin-bottom:4px}.wrap{max-width:1440px;margin:22px auto 48px;padding:0 28px;display:grid;grid-template-columns:minmax(340px,.83fr) minmax(570px,1.17fr);gap:26px;align-items:start}.left-col,.config-card{min-width:0}.product-stage{height:390px;background:linear-gradient(135deg,#f9fbff,#e8edf4);border:1px solid #e2e8f0;border-radius:13px;display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 5px 18px #17365d0a}.quality{position:absolute;left:16px;top:16px;background:#f01922;color:#fff;border-radius:30px;padding:8px 14px;font-size:12px;font-weight:800;z-index:1;box-shadow:0 5px 12px #f0192230}.banner-art{width:92%;height:90%;filter:drop-shadow(0 18px 12px #26344c35);transform:rotate(-4deg)}.stage-arrow{position:absolute;top:48%;width:38px;height:38px;border:0;border-radius:50%;background:#fff;color:var(--navy);font-size:24px;box-shadow:0 3px 12px #172e4c24;z-index:1}.stage-arrow.prev{left:14px}.stage-arrow.next{right:14px}.thumbs{display:flex;gap:12px;margin:12px 4px 18px}.thumb{width:82px;height:62px;border:2px solid transparent;border-radius:9px;background:#fff;display:grid;place-items:center;overflow:hidden;padding:3px}.thumb.active{border-color:var(--blue);box-shadow:0 0 0 3px #0878df18}.thumb svg{width:100%;height:100%}.benefits{background:linear-gradient(110deg,#e4f3ff,#dceeff);border-radius:12px;padding:14px 18px;display:grid;gap:7px}.benefit{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}.check{width:19px;height:19px;border-radius:50%;background:#0871d9;color:#fff;display:grid;place-items:center;font-size:12px;flex:none}.help{margin-top:17px;padding:14px 16px;background:#fff3cc;border:1px solid #ffc43d;border-radius:12px;display:flex;align-items:center;gap:12px}.help .bulb{font-size:25px}.help strong{display:block;font-size:15px}.help p{margin:3px 0 0;font-size:13px}.help button{margin-left:auto;background:#fff;border:1px solid #e9a900;border-radius:9px;padding:9px 13px;color:#513c00;font-weight:750;white-space:nowrap}.config-card{background:#fff;border:1px solid #dfe6f0;border-radius:14px;box-shadow:var(--shadow);overflow:hidden}.card-head{background:linear-gradient(100deg,#082d66,#07529a);color:#fff;padding:15px 20px;font-size:19px;font-weight:800;display:flex;align-items:center;gap:11px}.card-body{padding:20px}.top-config{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(200px,.9fr);gap:22px;align-items:start}.section-label{font-size:15px;font-weight:800;display:flex;align-items:center;gap:9px;margin-bottom:12px}.section-label .ico{font-size:20px;color:var(--navy2)}.dimensions{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.measure{display:flex;border:1px solid #cbd6e5;border-radius:8px;overflow:hidden;background:#fff}.measure input{width:100%;min-width:0;border:0;padding:11px 12px;color:var(--ink);outline:0;font-weight:650}.measure select{border:0;border-left:1px solid #d8e0eb;padding:0 9px;background:#f7f9fc;color:var(--ink);outline:0}.hint{text-align:center;color:#64748b;font-size:12px;margin:11px 0 0}.price-box{background:linear-gradient(145deg,#fff8e5,#ffefc7);border:1px solid #ffd15d;border-radius:12px;padding:15px;text-align:center}.price-box .section-label{justify-content:center;margin-bottom:8px}.price{font-size:clamp(30px,3vw,42px);font-weight:900;letter-spacing:-1.5px;color:#0b326c;line-height:1.15}.area{font-size:12px;color:#384a68;margin-top:5px;font-weight:650}.divider{height:1px;background:#e3e9f1;margin:18px 0}.options-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.select-wrap select{width:100%;padding:11px 12px;border:1px solid #cbd6e5;border-radius:8px;background:#fff;color:var(--ink);outline:0}.rate-note{font-size:12px;color:#65748b;margin-top:7px}.radio-list{display:grid;gap:11px;padding-top:2px}.radio{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;cursor:pointer}.radio input{accent-color:#0878df;width:18px;height:18px}.upload-label{margin-bottom:10px}.dropzone{border:1.5px dashed #9db1cc;border-radius:10px;background:#fbfdff;min-height:100px;padding:16px;display:flex;align-items:center;gap:15px;transition:.2s}.dropzone.drag{background:#eaf5ff;border-color:var(--blue)}.upload-icon{width:48px;height:48px;border-radius:50%;background:#e4f0ff;color:#096acb;display:grid;place-items:center;font-size:24px;flex:none}.upload-copy{flex:1;min-width:0}.upload-copy strong{display:block;font-size:14px}.upload-copy p{margin:5px 0 0;font-size:12px;color:#63718a}.browse{color:#0874d8;text-decoration:underline;cursor:pointer;font-weight:700}.file-rules{border-left:1px solid #d9e2ed;padding-left:18px;font-size:12px;line-height:1.8;color:#344765;min-width:145px}.file-rules strong{display:block}.file-name{font-size:12px;color:#0874d8;margin-top:6px;overflow-wrap:anywhere}.order-row{display:grid;grid-template-columns:1fr auto 1.3fr;gap:16px;align-items:center}.qty-title{font-weight:800;display:flex;gap:9px;align-items:center}.qty{display:flex;align-items:center;border:1px solid #d2dce9;border-radius:9px;overflow:hidden}.qty button{width:38px;height:42px;border:0;background:#f5f8fc;color:var(--navy);font-size:20px}.qty output{width:48px;text-align:center;font-weight:800}.add-cart{border:0;border-radius:10px;background:linear-gradient(100deg,#ffb900,#ffc400);padding:14px 18px;color:#142b50;font-weight:850;font-size:15px;box-shadow:0 5px 12px #ffb90032}.add-cart:hover{filter:brightness(.97);transform:translateY(-1px)}.trust{display:flex;justify-content:space-around;gap:10px;flex-wrap:wrap;background:#e4efff;border-radius:10px;padding:14px;margin-top:18px;font-size:12px;font-weight:700;color:#12366f}.trust span{display:flex;align-items:center;gap:7px}.trust b{font-size:16px;color:#0878bd}.admin-toggle{display:flex;justify-content:flex-end;margin-top:13px}.admin-toggle button{background:transparent;border:0;color:#6b7a90;font-size:12px;text-decoration:underline}.admin-panel{display:none;margin-top:12px;padding:16px;border:1px solid #b9c9df;background:#f8fbff;border-radius:10px}.admin-panel.open{display:block}.admin-panel h3{margin:0 0 12px;font-size:15px}.admin-fields{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.admin-fields label{font-size:12px;font-weight:700;display:grid;gap:5px}.admin-fields input{width:100%;padding:8px;border:1px solid #cbd6e5;border-radius:6px}.admin-save{margin-top:12px;background:var(--navy);color:#fff;border:0;border-radius:7px;padding:9px 13px;font-weight:700}.toast{position:fixed;right:22px;bottom:22px;background:#0b326c;color:#fff;padding:13px 18px;border-radius:10px;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);transition:.25s;z-index:10;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.cart-count{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:20px;background:#fff;color:var(--navy);font-size:11px;margin-left:5px;padding:0 5px}.footer{text-align:center;padding:20px;color:#728096;font-size:12px}
+@media(max-width:980px){.nav{gap:14px}.nav a{font-size:13px}.wrap{grid-template-columns:1fr;max-width:780px}.product-stage{height:420px}.hero{padding-left:5vw;padding-right:5vw}.hero-features{gap:14px;padding-left:20px}}
+@media(max-width:650px){.topbar{height:auto;min-height:70px;padding:12px 16px;flex-wrap:wrap}.brand{min-width:0}.brand-mark{width:43px;height:43px;font-size:23px}.brand-name{font-size:23px}.brand small{font-size:10px}.nav{order:3;width:100%;overflow:auto;padding:6px 0 2px;gap:20px}.nav a{white-space:nowrap}.cart-top{padding:10px 12px;font-size:12px}.hero{display:block;padding:22px 20px}.hero h1{font-size:27px}.hero p{font-size:13px;line-height:1.5}.hero-features{border:0;border-top:1px solid #ffffff55;padding:13px 0 0;margin-top:15px;justify-content:space-between}.feature{min-width:0;font-size:10px}.feature b{font-size:20px}.wrap{padding:0 13px;margin-top:14px;gap:16px}.product-stage{height:280px}.thumb{width:68px;height:54px}.card-body{padding:14px}.top-config{grid-template-columns:1fr;gap:14px}.price-box{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:12px 15px}.price-box .section-label{justify-content:flex-start;margin:0}.price{font-size:29px}.area{font-size:11px}.options-grid{grid-template-columns:1fr;gap:16px}.order-row{grid-template-columns:1fr auto;gap:12px}.qty-title{grid-column:1/-1}.add-cart{grid-column:1/-1;width:100%}.file-rules{min-width:0;border-left:0;border-top:1px solid #d9e2ed;padding:9px 0 0;width:100%}.dropzone{flex-wrap:wrap}.trust{justify-content:flex-start}.admin-fields{grid-template-columns:1fr 1fr}}
+@media(max-width:390px){.dimensions{gap:9px}.measure input{padding:10px 7px}.measure select{padding:0 5px}.product-stage{height:245px}.admin-fields{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="BannerPro home">
+    <div class="brand-mark">B</div>
+    <div><div class="brand-name">Banner<span>Pro</span></div><small>DESIGN • PRINT • DISPLAY</small></div>
+  </a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#">⌂ &nbsp;Home</a><a href="#configure">Products⌄</a><a href="#about">About Us</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="cart-top" id="cartTop" type="button">🛒 My Cart <span class="cart-count" id="cartCount">0</span></button>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Custom Banners <span>Made Easy!</span></h1>
+    <p>Configure, preview and order your perfect banner in just a few clicks.</p>
+  </div>
+  <div class="hero-features">
+    <div class="feature"><b>ϟ</b>Instant<br>Price Update</div>
+    <div class="feature"><b>♢</b>Premium<br>Quality</div>
+    <div class="feature"><b>▱</b>Fast<br>Delivery</div>
+    <div class="feature"><b>♧</b>Dedicated<br>Support</div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="left-col" id="gallery">
+    <div class="product-stage">
+      <span class="quality">★ &nbsp;High Quality Print</span>
+      <button class="stage-arrow prev" aria-label="Previous preview" type="button">‹</button>
+      <svg class="banner-art" viewBox="0 0 600 430" role="img" aria-label="Yellow grand opening vinyl banner product preview">
+        <defs>
+          <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe000"/><stop offset=".48" stop-color="#ffc400"/><stop offset="1" stop-color="#e6a900"/></linearGradient>
+          <linearGradient id="roll" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#d9dce1"/><stop offset="1" stop-color="#fff"/></linearGradient>
+          <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+        <path d="M54 110 L420 18 Q438 15 451 30 L570 304 Q580 326 560 342 L194 411 Q177 416 161 401 L38 148 Q28 127 54 110Z" fill="#8792a3" opacity=".28" filter="url(#soft)"/>
+        <path d="M45 102 L418 15 Q438 10 449 31 L558 286 Q569 310 547 325 L188 404 Q167 410 154 389 L31 143 Q20 119 45 102Z" fill="url(#yellow)" stroke="#d59d00" stroke-width="3"/>
+        <path d="M48 111 L418 24 L551 298 L181 390Z" fill="none" stroke="#fff4a3" stroke-width="2" stroke-dasharray="7 5" opacity=".9"/>
+        <g transform="translate(260 132) rotate(-5)" fill="#a00083" font-family="Arial,sans-serif" text-anchor="middle">
+          <text x="60" y="0" font-size="51" font-weight="900" font-style="italic">GRAND</text>
+          <text x="60" y="49" font-size="45" font-style="italic" font-weight="300">OPENING</text>
+          <text x="0" y="112" font-size="43" font-weight="900" font-style="italic">29</text>
+          <text x="70" y="99" font-size="18" font-weight="800">MARCH</text><text x="70" y="119" font-size="18" font-weight="800">2027</text>
+        </g>
+        <g transform="translate(76 160) rotate(-27)"><ellipse cx="0" cy="0" rx="12" ry="8" fill="#5c6064"/><ellipse cx="0" cy="0" rx="7" ry="4" fill="#c8cdd2"/><ellipse cx="0" cy="0" rx="3" ry="2" fill="#555"/></g>
+        <g transform="translate(502 302) rotate(-17)"><path d="M0 0 Q35 -18 63 5 L100 42 Q108 55 96 65 L65 72 Q46 68 35 55 L2 29Z" fill="url(#roll)" stroke="#b9bec6" stroke-width="3"/><ellipse cx="88" cy="54" rx="19" ry="13" fill="#d0a000"/><ellipse cx="88" cy="54" rx="9" ry="6" fill="#272d35"/></g>
+        <path d="M398 245 Q430 218 462 237 L486 254 L469 278 L432 269Z" fill="#6921c8"/><path d="M457 235 L492 224 L510 242 L480 258Z" fill="#f5f5f5"/><path d="M416 255 Q437 272 452 290 L434 306 Q411 288 399 273Z" fill="#5317a7"/>
+      </svg>
+      <button class="stage-arrow next" aria-label="Next preview" type="button">›</button>
+    </div>
+    <div class="thumbs">
+      <button class="thumb active" aria-label="Banner preview 1"><svg viewBox="0 0 100 70"><path d="M5 18L70 3 95 52 25 68Z" fill="#ffc400"/><text x="53" y="30" text-anchor="middle" font-size="11" font-weight="bold" fill="#a00083">GRAND</text><text x="53" y="43" text-anchor="middle" font-size="10" fill="#a00083">OPENING</text></svg></button>
+      <button class="thumb" aria-label="Banner preview 2"><svg viewBox="0 0 100 70"><rect x="8" y="17" width="80" height="39" rx="17" fill="#e8ebef"/><ellipse cx="75" cy="36" rx="16" ry="16" fill="#c5cbd2"/><ellipse cx="75" cy="36" rx="7" ry="7" fill="#626b77"/></svg></button>
+      <button class="thumb" aria-label="Banner preview 3"><svg viewBox="0 0 100 70"><path d="M8 12L80 5 93 55 22 65Z" fill="#f8c72b"/><circle cx="29" cy="48" r="8" fill="#747b84"/><circle cx="72" cy="19" r="6" fill="#747b84"/></svg></button>
+      <button class="thumb" aria-label="Banner preview 4"><svg viewBox="0 0 100 70"><rect x="4" y="5" width="92" height="60" rx="4" fill="#ffd02d"/><text x="50" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="#9c0082">GRAND</text><text x="50" y="45" text-anchor="middle" font-size="12" fill="#9c0082">OPENING</text></svg></button>
+    </div>
+    <div class="benefits">
+      <div class="benefit"><span class="check">✓</span>13 oz Matte Scrim Banner</div>
+      <div class="benefit"><span class="check">✓</span>Full color UV printed – Indoor and outdoor ready</div>
+      <div class="benefit"><span class="check">✓</span>Free hemming and grommets</div>
+      <div class="benefit"><span class="check">✓</span>Additional finishing available</div>
+      <div class="benefit"><span class="check">✓</span>Welded oversized banners available</div>
+    </div>
+    <div class="help" id="contact"><span class="bulb">☼</span><div><strong>Need Help?</strong><p>Our team is here to help you choose the right options.</p></div><button type="button" onclick="showToast('Contact form can be connected to your website.')">Contact Us</button></div>
+  </section>
+
+  <section class="config-card" id="configure">
+    <div class="card-head"><span>⚙</span> Configure Your Banner</div>
+    <div class="card-body">
+      <div class="top-config">
+        <div>
+          <div class="section-label"><span class="ico">⛶</span>Size (Inches / Feet)</div>
+          <div class="dimensions">
+            <div class="field"><label for="width">Width</label><div class="measure"><input id="width" type="number" min="1" max="100" step=".1" value="20"><select id="widthUnit" aria-label="Width unit"><option value="ft">ft</option><option value="in">in</option></select></div></div>
+            <div class="field"><label for="height">Height</label><div class="measure"><input id="height" type="number" min="1" max="100" step=".1" value="10"><select id="heightUnit" aria-label="Height unit"><option value="ft">ft</option><option value="in">in</option></select></div></div>
+          </div>
+          <p class="hint" id="sizeHint">Allowed size: 1–100 ft per dimension</p>
+        </div>
+        <div class="price-box">
+          <div><div class="section-label"><span class="ico">▦</span>Price Preview</div><div class="price" id="price">$158.00</div><div class="area" id="areaText">20 ft × 10 ft = 200 ft²</div></div>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <div class="options-grid">
+        <div>
+          <div class="section-label"><span class="ico">◈</span>Material</div>
+          <div class="select-wrap"><select id="material">
+            <option value="0.79" data-label="13oz. Matte Vinyl Banner">13oz. Matte Vinyl Banner</option>
+            <option value="0.95" data-label="13oz. Gloss Vinyl Banner">13oz. Gloss Vinyl Banner</option>
+            <option value="1.15" data-label="18oz. Heavy Duty Vinyl">18oz. Heavy Duty Vinyl</option>
+            <option value="1.35" data-label="Mesh Banner">Mesh Banner</option>
+          </select></div>
+          <div class="rate-note" id="rateNote">$0.79 per ft²</div>
+        </div>
+        <div>
+          <div class="section-label"><span class="ico">✧</span>Finishing Option</div>
+          <div class="radio-list">
+            <label class="radio"><input type="radio" name="finish" value="0" data-label="Hemmed Edges" checked>Hemmed Edges <small>(+$0.00)</small></label>
+            <label class="radio"><input type="radio" name="finish" value="12" data-label="Pole Pocket">Pole Pocket <small>(+$12.00)</small></label>
+            <label class="radio"><input type="radio" name="finish" value="20" data-label="Hem + Pole Pocket">Hem + Pole Pocket <small>(+$20.00)</small></label>
+          </div>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <div class="section-label upload-label"><span class="ico">☁</span>Artwork</div>
+      <div class="dropzone" id="dropzone">
+        <div class="upload-icon">⇧</div>
+        <div class="upload-copy"><strong>Upload Your Artwork</strong><p>Drag &amp; drop your file here or <label class="browse" for="artwork">browse</label></p><div class="file-name" id="fileName">No file selected</div></div>
+        <div class="file-rules"><strong>Accepted Formats:</strong> JPG, PNG, PDF<br><strong>Max File Size:</strong> 10MB</div>
+        <input id="artwork" type="file" accept=".jpg,.jpeg,.png,.pdf" hidden>
+      </div>
+      <div class="divider"></div>
+      <div class="order-row">
+        <div class="qty-title"><span class="ico">🛒</span>Quantity</div>
+        <div class="qty"><button id="minus" type="button" aria-label="Decrease quantity">−</button><output id="qty">1</output><button id="plus" type="button" aria-label="Increase quantity">+</button></div>
+        <button class="add-cart" id="addCart" type="button">🛒 &nbsp; Add to Cart &nbsp;›</button>
+      </div>
+      <div class="trust"><span><b>⬟</b>Secure &amp; Encrypted Checkout</span><span><b>▣</b>Fast Delivery</span><span><b>◉</b>100% Satisfaction</span></div>
+      <div class="admin-toggle"><button id="adminToggle" type="button">⚙ Admin pricing settings (demo)</button></div>
+      <div class="admin-panel" id="adminPanel">
+        <h3>Configurator settings</h3>
+        <div class="admin-fields">
+          <label>Minimum dimension (ft)<input id="minSize" type="number" value="1" min=".1" step=".1"></label>
+          <label>Maximum dimension (ft)<input id="maxSize" type="number" value="100" min="1" step="1"></label>
+          <label>Matte vinyl rate ($/ft²)<input id="matteRate" type="number" value=".79" min="0" step=".01"></label>
+          <label>Gloss vinyl rate ($/ft²)<input id="glossRate" type="number" value=".95" min="0" step=".01"></label>
+          <label>Heavy duty rate ($/ft²)<input id="heavyRate" type="number" value="1.15" min="0" step=".01"></label>
+          <label>Mesh banner rate ($/ft²)<input id="meshRate" type="number" value="1.35" min="0" step=".01"></label>
+          <label>Pole pocket surcharge ($)<input id="poleCharge" type="number" value="12" min="0" step=".01"></label>
+          <label>Hem + pocket surcharge ($)<input id="comboCharge" type="number" value="20" min="0" step=".01"></label>
+        </div>
+        <button class="admin-save" id="saveAdmin" type="button">Save settings for this session</button>
+        <p class="rate-note">Demo only: settings are held in this browser session. Connect these fields to your PHP/MySQL admin panel for permanent, secure pricing management.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer" id="about">© 2026 BannerPro. All Rights Reserved. | Designed & Developed by Zannatul Ferdousi. | Front-End Demo.</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $ = id => document.getElementById(id);
+let quantity = 1, cartItems = 0, lastPrice = 158;
+let settings = {min:1,max:100,rates:[.79,.95,1.15,1.35],pole:12,combo:20};
+const material = $('material');
+function number(id){return Math.max(0, Number($(id).value)||0)}
+function feet(value,unit){return unit==='in'?value/12:value}
+function money(value){return '$'+value.toFixed(2)}
+function selectedFinish(){const el=document.querySelector('input[name="finish"]:checked');return {cost:Number(el.value),label:el.dataset.label}}
+function calculate(){
+  const w=number('width'),h=number('height'),wf=feet(w,$('widthUnit').value),hf=feet(h,$('heightUnit').value);
+  const valid=w>0&&h>0&&wf>=settings.min&&hf>=settings.min&&wf<=settings.max&&hf<=settings.max;
+  $('width').setCustomValidity(valid?'':'Please enter a size within the allowed range.');
+  $('height').setCustomValidity(valid?'':'Please enter a size within the allowed range.');
+  const area=wf*hf,rate=Number(material.value),finish=selectedFinish();
+  const base=area*rate,unitPrice=base+finish.cost,total=unitPrice*quantity;
+  $('price').textContent=valid?money(total):'—';
+  $('areaText').textContent=valid?`${wf.toFixed(2).replace(/\.00$/,'')} ft × ${hf.toFixed(2).replace(/\.00$/,'')} ft = ${area.toFixed(2)} ft²`:'Enter valid dimensions';
+  $('rateNote').textContent=money(rate)+' per ft²';
+  $('sizeHint').textContent=`Allowed size: ${settings.min}–${settings.max} ft per dimension`;
+  $('sizeHint').style.color=valid?'#64748b':'#c62828';
+  lastPrice=total;
+  return {valid,w,h,wf,hf,area,rate,finish,unitPrice,total};
+}
+['width','height','widthUnit','heightUnit','material'].forEach(id=>$(id).addEventListener('input',calculate));
+document.querySelectorAll('input[name="finish"]').forEach(el=>el.addEventListener('change',calculate));
+$('minus').addEventListener('click',()=>{quantity=Math.max(1,quantity-1);$('qty').textContent=quantity;calculate()});
+$('plus').addEventListener('click',()=>{quantity=Math.min(999,quantity+1);$('qty').textContent=quantity;calculate()});
+function showToast(message){const t=$('toast');t.textContent=message;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2800)}
+window.showToast=showToast;
+function validateFile(file){
+ if(!file)return false;
+ const allowed=['image/jpeg','image/png','application/pdf'];
+ if(!allowed.includes(file.type)){showToast('Please upload a JPG, PNG or PDF file.');return false}
+ if(file.size>10*1024*1024){showToast('File is larger than the 10MB limit.');return false}
+ $('fileName').textContent=file.name+' · '+(file.size/1024/1024).toFixed(2)+' MB';
+ return true;
+}
+$('artwork').addEventListener('change',e=>{if(e.target.files.length)validateFile(e.target.files[0])});
+const drop=$('dropzone');
+['dragenter','dragover'].forEach(evt=>drop.addEventListener(evt,e=>{e.preventDefault();drop.classList.add('drag')}));
+['dragleave','drop'].forEach(evt=>drop.addEventListener(evt,e=>{e.preventDefault();drop.classList.remove('drag')}));
+drop.addEventListener('drop',e=>{const file=e.dataTransfer.files[0];if(file&&validateFile(file)){try{$('artwork').files=e.dataTransfer.files}catch(_){}}});
+$('addCart').addEventListener('click',()=>{
+ const data=calculate();if(!data.valid){showToast('Please correct the banner dimensions before adding to cart.');return}
+ const file=$('artwork').files[0];if(file&&!validateFile(file))return;
+ cartItems+=quantity;$('cartCount').textContent=cartItems;
+ showToast(`${quantity} banner${quantity>1?'s':''} added to cart · ${money(data.total)}`);
+});
+$('cartTop').addEventListener('click',()=>showToast(cartItems?`${cartItems} item(s) in your demo cart.`:'Your cart is currently empty.'));
+$('adminToggle').addEventListener('click',()=>$('adminPanel').classList.toggle('open'));
+$('saveAdmin').addEventListener('click',()=>{
+ const min=Number($('minSize').value),max=Number($('maxSize').value);
+ if(!(min>0&&max>=min)){showToast('Please enter valid minimum and maximum sizes.');return}
+ settings={min,max,rates:[number('matteRate'),number('glossRate'),number('heavyRate'),number('meshRate')],pole:number('poleCharge'),combo:number('comboCharge')};
+ [...material.options].forEach((o,i)=>o.value=settings.rates[i]);
+ document.querySelector('input[value="12"][data-label="Pole Pocket"]').value=settings.pole;
+ document.querySelector('input[value="20"][data-label="Hem + Pole Pocket"]').value=settings.combo;
+ calculate();showToast('Demo pricing settings updated for this session.');
+});
+document.querySelectorAll('.thumb').forEach((btn,i)=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.thumb').forEach(t=>t.classList.remove('active'));btn.classList.add('active');
+ const art=document.querySelector('.banner-art');art.style.transform=`rotate(${i===1?2:i===2?-1:i===3?1:-4}deg) scale(${i===1?.92:1})`;
+}));
+document.querySelectorAll('.stage-arrow').forEach((btn,i)=>btn.addEventListener('click',()=>{
+ const thumbs=[...document.querySelectorAll('.thumb')],active=thumbs.findIndex(t=>t.classList.contains('active'));
+ thumbs[(active+(i?1:thumbs.length-1))%thumbs.length].click();
+}));
+calculate();
+</script>
+</body>
+</html>

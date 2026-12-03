@@ -1,0 +1,19 @@
+<svg class="banner-art" viewBox="0 0 600 430" role="img" aria-label="Yellow grand opening vinyl banner product preview" style="transform: rotate(1deg) scale(1);" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe000"></stop><stop offset=".48" stop-color="#ffc400"></stop><stop offset="1" stop-color="#e6a900"></stop></linearGradient>
+          <linearGradient id="roll" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"></stop><stop offset=".5" stop-color="#d9dce1"></stop><stop offset="1" stop-color="#fff"></stop></linearGradient>
+          <filter id="soft"><feGaussianBlur stdDeviation="5"></feGaussianBlur></filter>
+        </defs>
+        <path d="M54 110 L420 18 Q438 15 451 30 L570 304 Q580 326 560 342 L194 411 Q177 416 161 401 L38 148 Q28 127 54 110Z" fill="#8792a3" opacity=".28" filter="url(#soft)"></path>
+        <path d="M45 102 L418 15 Q438 10 449 31 L558 286 Q569 310 547 325 L188 404 Q167 410 154 389 L31 143 Q20 119 45 102Z" fill="url(#yellow)" stroke="#d59d00" stroke-width="3"></path>
+        <path d="M48 111 L418 24 L551 298 L181 390Z" fill="none" stroke="#fff4a3" stroke-width="2" stroke-dasharray="7 5" opacity=".9"></path>
+        <g transform="translate(260 132) rotate(-5)" fill="#a00083" font-family="Arial,sans-serif" text-anchor="middle">
+          <text x="60" y="0" font-size="51" font-weight="900" font-style="italic">GRAND</text>
+          <text x="60" y="49" font-size="45" font-style="italic" font-weight="300">OPENING</text>
+          <text x="0" y="112" font-size="43" font-weight="900" font-style="italic">29</text>
+          <text x="70" y="99" font-size="18" font-weight="800">MARCH</text><text x="70" y="119" font-size="18" font-weight="800">2027</text>
+        </g>
+        <g transform="translate(76 160) rotate(-27)"><ellipse cx="0" cy="0" rx="12" ry="8" fill="#5c6064"></ellipse><ellipse cx="0" cy="0" rx="7" ry="4" fill="#c8cdd2"></ellipse><ellipse cx="0" cy="0" rx="3" ry="2" fill="#555"></ellipse></g>
+        <g transform="translate(502 302) rotate(-17)"><path d="M0 0 Q35 -18 63 5 L100 42 Q108 55 96 65 L65 72 Q46 68 35 55 L2 29Z" fill="url(#roll)" stroke="#b9bec6" stroke-width="3"></path><ellipse cx="88" cy="54" rx="19" ry="13" fill="#d0a000"></ellipse><ellipse cx="88" cy="54" rx="9" ry="6" fill="#272d35"></ellipse></g>
+        <path d="M398 245 Q430 218 462 237 L486 254 L469 278 L432 269Z" fill="#6921c8"></path><path d="M457 235 L492 224 L510 242 L480 258Z" fill="#f5f5f5"></path><path d="M416 255 Q437 272 452 290 L434 306 Q411 288 399 273Z" fill="#5317a7"></path>
+      </svg>
